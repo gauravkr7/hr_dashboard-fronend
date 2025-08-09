@@ -1,0 +1,116 @@
+.employeesPage {
+  display: flex;
+  height: 100vh;
+}
+
+.employeesContent {
+  flex: 1;
+  padding: 32px;
+  background-color: #f5f5f5;
+  box-sizing: border-box;
+}
+
+.employeesHeader {
+  height : 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: left;
+  margin-bottom: 24px;
+ 
+}
+.employeesHeaderTop {
+
+  justify-content: space-between;
+  width: 100%;
+  display: flex;
+  align-items: center;
+ 
+}
+.employeesHeaderBottom {
+  width: 100%;
+  justify-content: space-between;
+
+  display: flex;
+  align-items: center;
+ 
+}
+.leavesMain {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.appliedLeavesCard,
+.leaveCalendarCard {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.appliedLeavesHeader,
+.leaveCalendarHeader {
+  background: #4D007D;
+  color: white;
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+}
+
+.appliedLeavesTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.appliedLeavesTable th,
+.appliedLeavesTable td {
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.leaveProfilePic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.leaveRole {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.statusSelect {
+  border-radius: 20px;
+  padding: 0.25rem 0.5rem;
+}
+
+.docBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.leaveCalendarCard {
+  max-width: 300px;
+}
+
+.calendarBox {
+  padding: 1rem;
+}
+
+.approvedLeaves {
+  padding: 1rem;
+}
+
+.approvedLeaveItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.leaveProfilePicSmall {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
